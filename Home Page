@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit Card Reconciliation with Claude</title>
+<style>
+  :root {
+    --paper: #f7f8f5;
+    --ink: #1c2420;
+    --muted: #5b6760;
+    --rule: #cfd6cf;
+    --flag: #b3402a;
+    --ok: #2f6b4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #151a17;
+      --ink: #e8ece7;
+      --muted: #9aa69e;
+      --rule: #2b342f;
+      --flag: #e08a73;
+      --ok: #7fc4a2;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 2rem; }
+  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 2.5rem; }
+  h2 { font-size: 1.25rem; margin: 0 0 .5rem; }
+  h3 { font-size: 1rem; margin: 1.5rem 0 .25rem; font-family: system-ui, sans-serif; }
+  section { padding: 1.75rem 0; border-top: 1px solid var(--rule); }
+  p { margin: 0 0 .75rem; max-width: 36rem; }
+  .hours { color: var(--flag); font-weight: bold; }
+  .check { color: var(--ok); font-weight: bold; }
+  footer {
+    border-top: 1px solid var(--rule);
+    margin-top: 1rem;
+    padding: 1.25rem 0 0;
+    color: var(--muted);
+    font-family: system-ui, sans-serif;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Credit card reconciliation with Claude</h1>
+
+  <section id="problem">
+    <h2>The problem</h2>
+    <p>Reconciling the company's credit card statements took me <span class="hours">3-4 hours</span> every time.</p>
+    <p>Each statement had to be checked line by line, and a single mismatch could take a long time to track down.</p>
+    <p>Those hours pulled me away from the rest of my work.</p>
+  </section>
+
+  <section id="solution">
+    <h2>The solution</h2>
+    <p>I give Claude the credit card statements and ask it to verify that they line up.</p>
+    <p>Claude does the line-by-line checking, and I only review what it flags.</p>
+  </section>
+
+  <section id="results">
+    <h2>Did it work?</h2>
+
+    <h3>How it was used, and by whom</h3>
+    <p>I used it to check the company's credit card statements, both mine and my boss's.</p>
+
+    <h3>Did it fix the problem? How do you know</h3>
+    <p><span class="check">Yes.</span> A task that took 3-4 hours is now handled by Claude, and I only do some in-person task review.</p>
+    <p>The known risks were that a statement might not match up or that Claude might hallucinate. That is why a person still reviews the results rather than trusting them blindly.</p>
+
+    <h3>What I changed after testing</h3>
+    <p>If Claude finds a problem, it now highlights which bank statement didn't line up. Instead of rechecking everything, I go straight to the one statement that needs attention.</p>
+  </section>
+
+  <footer>Your Name</footer>
+</main>
+</body>
+</html>
