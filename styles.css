@@ -117,3 +117,14 @@ section { padding: 1.5rem 0; }
   font-family: system-ui, sans-serif;
   color: var(--ink);
 }
+/* ---------- Takeaway cards ---------- */
+.takeaway-cards {
+  display: grid;
+  gap: 1rem;
+}
+
+.takeaway-cards .card:hover { border-color: var(--rule); }
+.takeaway-cards .card:nth-child(1) { border-top: 4px solid var(--ok); }
+.takeaway-cards .card:nth-child(2) { border-top: 4px solid var(--flag); }
+.takeaway-cards .card:nth-child(3) { border-top: 4px solid var(--ink); }
+.takeaway-cards .card p { font-size: 1rem; }
