@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">Credit card reconciliation example in a spreadsheet</title>
+  <desc id="d">A sample Excel-style spreadsheet comparing credit card statement amounts to company records. Seven rows match and show Match in green. The hotel row shows 84.50 on the statement and 48.50 in the records, a 36.00 difference, and is flagged in red.</desc>
+  <defs>
+    <clipPath id="win"><rect x="20" y="20" width="920" height="430" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="960" height="470" rx="16" fill="#f7f8f5"/>
+  <rect x="20" y="20" width="920" height="430" rx="10" fill="#ffffff" stroke="#c9cfca" stroke-width="2"/>
+
+  <g clip-path="url(#win)" font-family="Calibri, Carlito, Arial, sans-serif">
+    <!-- Title bar -->
+    <rect x="20" y="20" width="920" height="34" fill="#217346"/>
+    <circle cx="42" cy="37" r="5" fill="#ffffff" opacity="0.85"/>
+    <circle cx="60" cy="37" r="5" fill="#ffffff" opacity="0.55"/>
+    <circle cx="78" cy="37" r="5" fill="#ffffff" opacity="0.35"/>
+    <text x="480" y="42" text-anchor="middle" font-size="15" fill="#ffffff">reconciliation.xlsx  -  Excel</text>
+
+    <!-- Ribbon tabs -->
+    <rect x="20" y="54" width="920" height="28" fill="#f3f3f3"/>
+    <g font-size="13" fill="#444">
+      <text x="40" y="73">File</text>
+      <text x="92" y="73" font-weight="700" fill="#217346">Home</text>
+      <line x1="90" y1="78" x2="128" y2="78" stroke="#217346" stroke-width="3"/>
+      <text x="150" y="73">Insert</text>
+      <text x="204" y="73">Formulas</text>
+      <text x="272" y="73">Data</text>
+      <text x="318" y="73">Review</text>
+    </g>
+
+    <!-- Formula bar -->
+    <rect x="20" y="82" width="920" height="30" fill="#ffffff"/>
+    <rect x="30" y="87" width="60" height="20" fill="#fff" stroke="#bdbdbd"/>
+    <text x="60" y="102" text-anchor="middle" font-size="13" fill="#222">E5</text>
+    <text x="106" y="102" font-size="14" font-style="italic" fill="#666">fx</text>
+    <text x="134" y="102" font-size="14" fill="#222">=C5-D5</text>
+    <line x1="20" y1="112" x2="940" y2="112" stroke="#d4d4d4"/>
+
+    <!-- Column letters -->
+    <rect x="20" y="112" width="790" height="24" fill="#f1f1f1"/>
+    <g font-size="13" fill="#555" text-anchor="middle">
+      <text x="105" y="129">A</text>
+      <text x="250" y="129">B</text>
+      <text x="410" y="129">C</text>
+      <text x="530" y="129">D</text>
+      <text x="645" y="129">E</text>
+      <text x="755" y="129">F</text>
+    </g>
+
+    <!-- Row number column -->
+    <rect x="20" y="136" width="40" height="280" fill="#f1f1f1"/>
+
+    <!-- Header row fill -->
+    <rect x="60" y="136" width="750" height="28" fill="#dfeee4"/>
+
+    <!-- Flagged row fill -->
+    <rect x="60" y="248" width="750" height="28" fill="#fde8e4"/>
+
+    <!-- Match status cells -->
+    <g fill="#e2f2e8">
+      <rect x="700" y="164" width="110" height="28"/>
+      <rect x="700" y="192" width="110" height="28"/>
+      <rect x="700" y="220" width="110" height="28"/>
+      <rect x="700" y="276" width="110" height="28"/>
+      <rect x="700" y="304" width="110" height="28"/>
+      <rect x="700" y="332" width="110" height="28"/>
+      <rect x="700" y="360" width="110" height="28"/>
+    </g>
+    <!-- Flagged status cell -->
+    <rect x="700" y="248" width="110" height="28" fill="#f4b7ab"/>
+
+    <!-- Grid: horizontal -->
+    <g stroke="#d9d9d9" stroke-width="1">
+      <line x1="20" y1="136" x2="810" y2="136"/>
+      <line x1="20" y1="164" x2="810" y2="164"/>
+      <line x1="20" y1="192" x2="810" y2="192"/>
+      <line x1="20" y1="220" x2="810" y2="220"/>
+      <line x1="20" y1="248" x2="810" y2="248"/>
+      <line x1="20" y1="276" x2="810" y2="276"/>
+      <line x1="20" y1="304" x2="810" y2="304"/>
+      <line x1="20" y1="332" x2="810" y2="332"/>
+      <line x1="20" y1="360" x2="810" y2="360"/>
+      <line x1="20" y1="388" x2="810" y2="388"/>
+      <line x1="20" y1="416" x2="810" y2="416"/>
+    </g>
+    <!-- Grid: vertical -->
+    <g stroke="#d9d9d9" stroke-width="1">
+      <line x1="60" y1="112" x2="60" y2="416"/>
+      <line x1="150" y1="112" x2="150" y2="416"/>
+      <line x1="350" y1="112" x2="350" y2="416"/>
+      <line x1="470" y1="112" x2="470" y2="416"/>
+      <line x1="590" y1="112" x2="590" y2="416"/>
+      <line x1="700" y1="112" x2="700" y2="416"/>
+      <line x1="810" y1="112" x2="810" y2="416"/>
+    </g>
+    <line x1="60" y1="388" x2="810" y2="388" stroke="#555" stroke-width="2"/>
+
+    <!-- Row numbers -->
+    <g font-size="12" fill="#666" text-anchor="middle">
+      <text x="40" y="155">1</text><text x="40" y="183">2</text><text x="40" y="211">3</text>
+      <text x="40" y="239">4</text><text x="40" y="267">5</text><text x="40" y="295">6</text>
+      <text x="40" y="323">7</text><text x="40" y="351">8</text><text x="40" y="379">9</text>
+      <text x="40" y="407">10</text>
+    </g>
+
+    <!-- Header row text -->
+    <g font-size="14" font-weight="700" fill="#1c2420">
+      <text x="68" y="155">Date</text>
+      <text x="158" y="155">Merchant</text>
+      <text x="462" y="155" text-anchor="end">Statement</text>
+      <text x="582" y="155" text-anchor="end">Records</text>
+      <text x="692" y="155" text-anchor="end">Difference</text>
+      <text x="710" y="155">Status</text>
+    </g>
+
+    <!-- Data rows -->
+    <g font-size="14" fill="#1c2420">
+      <text x="68" y="183">11/03</text><text x="158" y="183">Office supplies</text>
+      <text x="462" y="183" text-anchor="end">126.40</text><text x="582" y="183" text-anchor="end">126.40</text><text x="692" y="183" text-anchor="end">0.00</text>
+
+      <text x="68" y="211">11/05</text><text x="158" y="211">Airfare</text>
+      <text x="462" y="211" text-anchor="end">412.00</text><text x="582" y="211" text-anchor="end">412.00</text><text x="692" y="211" text-anchor="end">0.00</text>
+
+      <text x="68" y="239">11/06</text><text x="158" y="239">Software subscription</text>
+      <text x="462" y="239" text-anchor="end">19.99</text><text x="582" y="239" text-anchor="end">19.99</text><text x="692" y="239" text-anchor="end">0.00</text>
+
+      <text x="68" y="267">11/08</text><text x="158" y="267">Hotel</text>
+      <text x="462" y="267" text-anchor="end">84.50</text><text x="582" y="267" text-anchor="end">48.50</text>
+      <text x="692" y="267" text-anchor="end" font-weight="700" fill="#b3402a">36.00</text>
+
+      <text x="68" y="295">11/10</text><text x="158" y="295">Client lunch</text>
+      <text x="462" y="295" text-anchor="end">62.15</text><text x="582" y="295" text-anchor="end">62.15</text><text x="692" y="295" text-anchor="end">0.00</text>
+
+      <text x="68" y="323">11/12</text><text x="158" y="323">Shipping</text>
+      <text x="462" y="323" text-anchor="end">38.20</text><text x="582" y="323" text-anchor="end">38.20</text><text x="692" y="323" text-anchor="end">0.00</text>
+
+      <text x="68" y="351">11/14</text><text x="158" y="351">Fuel</text>
+      <text x="462" y="351" text-anchor="end">54.75</text><text x="582" y="351" text-anchor="end">54.75</text><text x="692" y="351" text-anchor="end">0.00</text>
+
+      <text x="68" y="379">11/17</text><text x="158" y="379">Parking</text>
+      <text x="462" y="379" text-anchor="end">18.00</text><text x="582" y="379" text-anchor="end">18.00</text><text x="692" y="379" text-anchor="end">0.00</text>
+    </g>
+
+    <!-- Status text -->
+    <g font-size="14" font-weight="700" fill="#1e6b44">
+      <text x="710" y="183">Match</text><text x="710" y="211">Match</text><text x="710" y="239">Match</text>
+      <text x="710" y="295">Match</text><text x="710" y="323">Match</text><text x="710" y="351">Match</text>
+      <text x="710" y="379">Match</text>
+    </g>
+    <text x="710" y="267" font-size="14" font-weight="700" fill="#9c2a14">Flagged</text>
+
+    <!-- Total row -->
+    <g font-size="14" font-weight="700" fill="#1c2420">
+      <text x="158" y="407">Total</text>
+      <text x="462" y="407" text-anchor="end">815.99</text>
+      <text x="582" y="407" text-anchor="end">779.99</text>
+      <text x="692" y="407" text-anchor="end" fill="#b3402a">36.00</text>
+      <text x="710" y="407" fill="#b3402a">1 flagged</text>
+    </g>
+
+    <!-- Selected cell E5 -->
+    <rect x="590" y="248" width="110" height="28" fill="none" stroke="#217346" stroke-width="3"/>
+
+    <!-- Callout -->
+    <polygon points="812,262 822,256 822,268" fill="#b3402a"/>
+    <rect x="822" y="232" width="112" height="60" rx="8" fill="#ffffff" stroke="#b3402a" stroke-width="2"/>
+    <g font-size="13" font-weight="700" fill="#b3402a" text-anchor="middle">
+      <text x="878" y="255">Claude flagged</text>
+      <text x="878" y="272">this row: $36.00</text>
+      <text x="878" y="287" font-weight="400" fill="#5b6760">gap to review</text>
+    </g>
+
+    <!-- Sheet tabs -->
+    <rect x="20" y="416" width="920" height="34" fill="#f3f3f3"/>
+    <rect x="30" y="416" width="130" height="28" fill="#ffffff"/>
+    <line x1="30" y1="442" x2="160" y2="442" stroke="#217346" stroke-width="3"/>
+    <text x="95" y="435" text-anchor="middle" font-size="13" font-weight="700" fill="#217346">Statement check</text>
+    <text x="198" y="435" text-anchor="middle" font-size="13" fill="#666">Notes</text>
+    <text x="928" y="437" text-anchor="end" font-size="12" font-style="italic" fill="#666">Sample data for illustration, not real transactions</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiZGY2N2Q1Yi0zNDZlLTRlZGQtYWMxNy03OGUyNWJkNzNhMDIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHnRS4C4YkMACZqJoNDjhuIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozNWYzNDExYi02MGIxLTQ3NzMtYmQ5ZS1lY2JhZWQ0OGI0ZjVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoG1MOVA/xhJBjDsiuYFEOlwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggcazIXvZzLXNg40y/suWwSJhIL9Ot0k//jXEyim85XOakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPQ3JN+EWTVDBpsuuYH0/9EAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFuhg7/TLyubIceXzEH8yRUivJWid7bGw3+EoWuyI1rLZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSTaZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJkZjY3ZDViLTM0NmUtNGVkZC1hYzE3LTc4ZTI1YmQ3M2EwMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ1NDkwMmM0LWFhZTEtNGMyYy1iN2IyLWExODExZmRiZDJjMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBxrMhe9nMtc2DjTL+y5bBImEgv063ST/+NcTKKbzlc5qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggfIohgRYNMxLKzwltcI5Z4sL1OpdQ3SI7FKVlfstPrGmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggRKkQOFI2n2PE5q83JRs7/KUKMrFAmyCsr/NtAufkvUh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKPdrM0D5VavyGKCJqUklBbpJRgZ7yoqBYUgMtv1sxEpDHxY8gJsjbpUvTG1ENTL1bxEJkjPbGQIG2vXnXqvy64=</c2pa:manifest></metadata></svg>
