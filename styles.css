@@ -128,3 +128,44 @@ section { padding: 1.5rem 0; }
 .takeaway-cards .card:nth-child(2) { border-top: 4px solid var(--flag); }
 .takeaway-cards .card:nth-child(3) { border-top: 4px solid var(--ink); }
 .takeaway-cards .card p { font-size: 1rem; }
+
+css
+/* ---------- Home page title ---------- */
+.hero {
+  padding-top: 4rem;
+  padding-bottom: 2.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 .75rem;
+  font-family: system-ui, sans-serif;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ok);
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -.01em;
+}
+
+.hero h1::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 4px;
+  margin-top: 1rem;
+  border-radius: 2px;
+  background: var(--ok);
+}
+
+.subtitle {
+  margin: 0;
+  max-width: 34rem;
+  font-size: 1.15rem;
+  color: var(--muted);
+}
